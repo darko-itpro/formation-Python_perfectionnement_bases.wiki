@@ -1,7 +1,4 @@
-Pour cet exercice, vous aurez besoin de la lib suivante : [pyschool-lib \(v0.5\)](https://github.com/darko-itpro/pyschool-lib/releases/download/v0.5.0/pyschoollib-0.5.0-py3-none-any.whl)
-Après le téléchargement, installez la.
-
-Ce package contient un module `pyacademy.datasource`  qui contient  les fonctions `load_students_list()` et `load_grades(course:str)`.
+Pour cet exercice, vous utiliserez le module `pylib.datasources.pyacademy`. Celui-ci contient deux fonctions, `load_students_list()` et `load_grades(course:str)`.
 
 La première retourne une liste d’étudiants
 
