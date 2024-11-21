@@ -7,10 +7,12 @@ with IndentContext() as ic:
     ic.print("une autre ligne")
     with ic:
         ic.print("une ligne indentée")
+    ic.print("une autre ligne")
 ```
 Doit  donner une sortie comme ceci :
 ```
 une ligne
 une autre ligne
     une ligne indentée
+une autre ligne
 ```
