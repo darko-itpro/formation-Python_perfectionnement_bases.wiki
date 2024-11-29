@@ -4,12 +4,12 @@ En Python, il est possible de mesurer la durée d’exécution d’un code de la
 ```python
 import time
 
-start = time.process_time()
+start = time.time()
 
 for x in range(1_000_000):
     y = x ** 2
 
-end = time.process_time()
+end = time.time()
 
 print(end - start, "secondes se sont écoulées")
 ```
