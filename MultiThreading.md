@@ -1,6 +1,6 @@
 ## Sujet : Téléchargement simulé de fichiers en parallèle
 
-###Contexte :
+### Contexte :
 Vous êtes chargé(e) de simuler le téléchargement de plusieurs fichiers à partir d’un serveur. Chaque téléchargement prend un temps aléatoire entre 1 et 5 secondes. Vous devez démarrer tous les téléchargements en même temps, et afficher un message lorsque chacun d’eux est terminé.
 
 ### Spécifications de l’exercice :
