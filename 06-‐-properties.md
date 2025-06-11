@@ -1,9 +1,9 @@
 Le module `pyflix.mediatheque` contient une classe `TvShow` qui représente une série. Pour l’instant tous les attributs sont publics.
 
-Commencez par vérifier le bon fonctionnement :
-* Le titre est un attribut et doit être en minuscules, la première lettre des mots en capitale.
-* Nous devons pouvoir obtenir la liste des épisodes par un attribut
-* Un épisode doit être ajoutés par la méthode `add_episode()`.
+Commencez par vérifier la conformité des spécifications :
+* Le titre est un attribut du nom `main` et doit être en minuscules, la première lettre des mots en capitale.
+* La liste des épisodes est retournée par un attribut
+* Un épisode est ajoutés par la méthode `add_episode()`.
 * Ajouter un doublon doit résulter en une exception.
 
 Ensuite, vous devrez vous assurer que :
