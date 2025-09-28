@@ -2,7 +2,7 @@
 Écrire un décorateur qui permet de compter le nombre d’appels à une fonction.
 
 ## Exemple
-Ainsi, si nous écrivons le code
+Le code suivant…
 ```python
 @count_calls
 def some_func():
@@ -14,7 +14,7 @@ some_func()
 print(some_func.nbcalls())
 ```
 
-Doit donner
+…doit donner :
 ```
 0
 func called
