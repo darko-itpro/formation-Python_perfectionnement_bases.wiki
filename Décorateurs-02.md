@@ -1,4 +1,7 @@
+## Sujet
 Écrire un décorateur qui permet de compter le nombre d’appels à une fonction.
+
+## Exemple
 Ainsi, si nous écrivons le code
 ```python
 @count_calls
