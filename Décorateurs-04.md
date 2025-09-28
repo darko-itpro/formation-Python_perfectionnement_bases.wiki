@@ -1,13 +1,13 @@
 Soit les fonctions suivantes :
 ```python
-def notify1():
-    print("notification from first")
+def notify_mail():
+    print("notification on mail")
 
-def notify2():
-    print("notification from second")
+def notify_sms():
+    print("notification on message")
 
-def notify3():
-    print("notification from third")
+def notify_push():
+    print("notification on push service")
 
 def send_notifications():
     pass
@@ -15,18 +15,15 @@ def send_notifications():
 
 Recopiez ce code dans un fichier source.
 
-Ces fonctions `notifyX()` sont des fonctions d’envoi de message. 
+Ces fonctions `notifyX()` sont des fonctions d’envoi de message.
 
 ## Exercice
 ### Première partie
+Vous allez compléter la fonction `send_notifications()` pour qu'elle déclenche l'envoi de notifications en exécutant des fonctions `notifyX()`. Pour cela, vous allez créer un décorateur afin de décorer une ou plusieurs de ces fonctions `notifyX()`. Lorsque `send_notifications()` sera exécuté, toutes les fonctions décorées (et uniquement celles-ci) devront être exécutées.
 
-Nous allons créer un décorateur. Celui-ci décorera les (mais pas forcément toutes) fonctions `notifyX()`.
-
-Lors d’un appel à `send_notifications()`, toutes les fonctions décorées devront être exécutées.
-
-Vous aurez certainement besoin d’une liste pour cela…
+Indice : vous aurez certainement besoin d’une liste pour cela…
 
 ### Seconde partie
-Pour cette partie, vous pouvez soit faire évoluer le code de la partie 1 soit le dupliquer pour l’adapter.
+Pour cette partie, dupliquez le fichier de l'exercice si vous souhaitez le conserver car il vous fera perdre la partie précédente.
 
-Le décorateur de ces fonction doit pouvoir recevoir un paramètre qui est la priorité représenté par un entier. La fonction `send_notifications(priority)`  doit activer toutes les fonction décorées par la priorité indiquée ou supérieure.
+Le décorateur de ces fonction doit être paramétré. Le paramètre est la priorité de la notification. Cette priorité est représentée par un entier positif ou nul, 0 représente la priorité la plus faible. La fonction d'envoi qui devient `send_notifications(priority:int = 0)` doit activer toutes les fonction décorées par la priorité indiquée ou supérieure.
