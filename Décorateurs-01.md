@@ -1,4 +1,4 @@
-Introduction
+## Introduction
 En Python, il est possible de mesurer la durée d’exécution d’un code de la manière suivante :
 
 ```python
