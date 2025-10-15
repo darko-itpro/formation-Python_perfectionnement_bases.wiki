@@ -1,6 +1,8 @@
 Nous allons écrire une fonction qui simule faire quelque chose de « long ». Soit donc la fonction suivante.
 
 ```python
+import time
+
 def long_call(value:int):
     time.sleep(2)
     return value**2
