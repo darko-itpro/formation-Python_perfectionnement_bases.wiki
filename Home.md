@@ -1,5 +1,8 @@
 # Bienvenu sur le Wiki de la formation Python, perfectionnement.
 
+> [!WARNING]
+> À partir de novembre 2025, le contenu du wiki migrera vers les pages GitHub. L'URL sera indiquée ici.
+
 Les pages de ce wiki constituent les exercices et des informations sur la formation.
 
 ## Liens vers les exercices standards
